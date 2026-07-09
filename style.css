@@ -1,0 +1,131 @@
+/* Configurações Gerais e Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+:root {
+    --bg-color: #f4f6f9;
+    --text-color: #1c2d42;
+    --card-bg: #ffffff;
+    --primary-color: #167bf7;
+    --accent-color: #051933;
+}
+
+[data-theme="dark"] {
+    --bg-color: #0b132b;
+    --text-color: #e0e6ed;
+    --card-bg: #1c2541;
+    --primary-color: #4895ef;
+    --accent-color: #5bc0be;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background-color: var(--accent-color);
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+.btn-theme {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-theme:hover {
+    opacity: 0.9;
+}
+
+/* Seção Hero (Destaque) */
+.hero {
+    text-align: center;
+    padding: 60px 20px; /* Ótimo espaçamento vertical */
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Galeria de Cards */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Espaço entre os cards */
+    padding-bottom: 60px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 20px 20px 10px 20px;
+}
+
+.card p {
+    padding: 0 20px;
+    font-size: 15px;
+    opacity: 0.8;
+}
+
+/* Rodapé */
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    font-size: 14px;
+}
